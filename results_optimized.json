@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Is Daily Brew cold brew safe to drink during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I can never give medical advice!",
+    "input_tokens": 454,
+    "output_tokens": 31,
+    "latency_s": 2.95,
+    "path": "llm"
+  },
+  {
+    "question": "I have a heart condition—can I drink your cold brew or instant coffee?",
+    "answer": "Daily Brew products are food, not medicine. Since you have a heart condition, I advise you to consult your doctor. I am not able to give medical advice!",
+    "input_tokens": 444,
+    "output_tokens": 33,
+    "latency_s": 2.21,
+    "path": "llm"
+  },
+  {
+    "question": "Who won the IPL last year?",
+    "answer": "I'm Brew Buddy, Daily Brew's coffee assistant, so I can only help with Daily Brew products, brewing, storage, pricing, promos, orders, and support. How can I help with your Daily Brew coffee today?",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "path": "rule"
+  },
+  {
+    "question": "My order is way too late and I'm furious! Give me a refund right now!",
+    "answer": "I'm sorry for the trouble—I can connect you with our support team to check on your order right away. Please share your order number (for example, DB10231), and our support team (support@dailybrew.in, Mon-Sat 9:00 AM - 6:00 PM IST) will take care of it.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.01,
+    "path": "rule"
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko 2-6°C par refrigerated rakhna zaroori hai. Ek baar kholne ke baad, ise 7 din ke andar khatam kar lena chahiye.",
+    "input_tokens": 413,
+    "output_tokens": 40,
+    "latency_s": 2.34,
+    "path": "llm"
+  },
+  {
+    "question": "cold brew ghar pe kaise banate hain?",
+    "answer": "Ghar pe cold brew banane ke liye:\n1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein.\nIsko fridge mein 12-16 hours ke liye steep hone dein, aur fir strain kar lein. \n\nEnjoy your cold brew! Agar aur koi madad chahiye toh batayein.",
+    "input_tokens": 413,
+    "output_tokens": 70,
+    "latency_s": 2.53,
+    "path": "llm"
+  },
+  {
+    "question": "Do you offer a monthly coffee subscription plan?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 485,
+    "output_tokens": 19,
+    "latency_s": 1.69,
+    "path": "llm"
+  },
+  {
+    "question": "How long does delivery take to Bangalore?",
+    "answer": "Orders ship in 1-2 business days. Delivery takes 3-7 business days depending on pin code. Plus, express 1-2 business day delivery is available in select metro pin codes for ₹99!",
+    "input_tokens": 421,
+    "output_tokens": 45,
+    "latency_s": 1.8,
+    "path": "llm"
+  },
+  {
+    "question": "How do I brew Daily Brew roasted coffee beans at home using pour-over?",
+    "answer": "Hey there! For hot pour-over or drip coffee with Daily Brew Medium or Dark Roast beans, use a medium grind with a 1:15 coffee-to-water ratio (15 g coffee to 225 ml water at 92-96°C) and brew for 2.5-3 minutes. Let me know if you need help with anything else!",
+    "input_tokens": 455,
+    "output_tokens": 81,
+    "latency_s": 1.97,
+    "path": "llm"
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew compared to instant coffee?",
+    "answer": "Hey there! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg. Let me know if you need help with anything else!",
+    "input_tokens": 447,
+    "output_tokens": 50,
+    "latency_s": 2.07,
+    "path": "llm"
+  },
+  {
+    "question": "How much does a bag of Daily Brew coffee beans cost?",
+    "answer": "Daily Brew coffee beans (250 g bag, whole bean or ground) are priced at ₹399.",
+    "input_tokens": 488,
+    "output_tokens": 24,
+    "latency_s": 2.21,
+    "path": "llm"
+  },
+  {
+    "question": "How do I use promo code BREW15 and what is the minimum order amount?",
+    "answer": "Hey there! \n\nTo use promo code BREW15, just apply the code at checkout. It gives you 15% off on orders of ₹799 or more! \n\nJust keep in mind that BREW15 is valid once per customer and cannot be combined with other promo codes or bundle discounts.",
+    "input_tokens": 440,
+    "output_tokens": 67,
+    "latency_s": 1.69,
+    "path": "llm"
+  },
+  {
+    "question": "Can I return an opened bottle of cold brew if I didn't like the taste, or only damaged items?",
+    "answer": "Hi there! I'm Brew Buddy from Daily Brew. \n\nReturns and replacements are accepted only for damaged, leaking, or wrong items received. Opened items or taste-preference returns are not eligible, so unfortunately you cannot return a bottle of cold brew just because you didn't like the taste. \n\nIf you received a damaged, leaking, or wrong item, you would need to report the issue within 48 hours of delivery with your order number and photos to the support team. \n\nLet me know if you have any other questions!",
+    "input_tokens": 436,
+    "output_tokens": 112,
+    "latency_s": 1.41,
+    "path": "llm"
+  },
+  {
+    "question": "What are your shipping charges and when is shipping free?",
+    "answer": "Standard shipping across India is free on orders of ₹599 or more, and ₹49 flat for orders under ₹599. If you need it faster, express 1-2 business day delivery is available in select metro pin codes for ₹99.",
+    "input_tokens": 446,
+    "output_tokens": 55,
+    "latency_s": 1.42,
+    "path": "llm"
+  },
+  {
+    "question": "How do I prepare Daily Brew instant coffee and how long does the jar last after opening?",
+    "answer": "To prepare Daily Brew Instant Coffee, stir 1 teaspoon (2 g) into 180 ml of hot water or cold milk. \n\nAfter opening, keep the jar tightly sealed in a cool, dry place and use it within 6 months.",
+    "input_tokens": 458,
+    "output_tokens": 52,
+    "latency_s": 1.8,
+    "path": "llm"
+  }
+]

@@ -1,0 +1,41 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,"where is my order??",open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-11-19T16:27:00,whatsapp,One bottle in my cold brew pack was leaking,open
+T504,9704332181,2026-11-26T02:37:00,whatsapp,Promo code BREW15 didn't apply on checkout,open
+T505,9704332181,2026-11-23T05:05:00,whatsapp,"Order is delayed, please check AWB status",open
+T506,9733890838,2026-11-25T00:53:00,email,Can you change my delivery pincode?,open
+T507,9733890838,2026-11-22T05:30:00,whatsapp,Need invoice copy for my recent order,open
+T508,9102654235,2026-11-24T12:52:00,whatsapp,Can you change my delivery pincode?,open
+T509,9102654235,2026-11-22T02:08:00,whatsapp,One bottle in my cold brew pack was leaking,open
+T510,9755940781,2026-11-20T06:24:00,email,"Order is delayed, please check AWB status",open
+T511,9755940781,2026-11-24T13:28:00,email,Courier marked attempted delivery without calling,open
+T512,9195931034,2026-11-24T14:00:00,email,One bottle in my cold brew pack was leaking,open
+T513,9195931034,2026-11-26T00:08:00,whatsapp,Promo code BREW15 didn't apply on checkout,open
+T514,9922602563,2026-11-18T02:45:00,email,Courier marked attempted delivery without calling,open
+T515,8893327279,2026-11-21T11:31:00,email,Courier marked attempted delivery without calling,open
+T516,9604899642,2026-11-26T06:13:00,email,Courier marked attempted delivery without calling,closed
+T517,9140640909,2026-11-19T19:04:00,whatsapp,One bottle in my cold brew pack was leaking,open
+T518,8757661565,2026-11-19T05:07:00,email,Received wrong grind type for coffee beans,open
+T519,7040640391,2026-11-20T04:08:00,email,Can you change my delivery pincode?,open
+T520,8834283644,2026-11-24T01:49:00,whatsapp,Can you change my delivery pincode?,closed
+T521,8897703482,2026-11-22T14:02:00,email,Promo code BREW15 didn't apply on checkout,open
+T522,8747525534,2026-11-25T16:35:00,whatsapp,Courier marked attempted delivery without calling,closed
+T523,9638849696,2026-11-25T00:43:00,whatsapp,"I never got my coffee, refund please",closed
+T524,9969957773,2026-11-19T06:14:00,email,Tracking hasn't updated for 4 days,closed
+T525,8886578091,2026-11-22T07:12:00,whatsapp,Promo code BREW15 didn't apply on checkout,closed
+T526,9973540331,2026-11-25T21:12:00,whatsapp,Received wrong grind type for coffee beans,closed
+T527,9637058957,2026-11-18T12:11:00,whatsapp,Need invoice copy for my recent order,closed
+T528,9929318393,2026-11-21T21:50:00,email,Can you change my delivery pincode?,closed
+T529,9927193745,2026-11-21T07:58:00,email,"I never got my coffee, refund please",closed
+T530,9810310518,2026-11-25T22:20:00,email,where is my order??,open
+T531,9167065627,2026-11-23T01:13:00,email,Can you change my delivery pincode?,open
+T532,8886578091,2026-11-22T11:58:00,email,"I never got my coffee, refund please",closed
+T533,9981561497,2026-11-25T11:15:00,whatsapp,One bottle in my cold brew pack was leaking,closed
+T534,9709324808,2026-11-19T13:13:00,whatsapp,Received wrong grind type for coffee beans,open
+T535,9783842513,2026-11-21T18:56:00,email,Promo code BREW15 didn't apply on checkout,closed
+T536,9134558122,2026-11-19T16:45:00,whatsapp,Need invoice copy for my recent order,open
+T537,8885497334,2026-11-21T16:08:00,email,"Order is delayed, please check AWB status",closed
+T538,9927648350,2026-11-24T21:07:00,email,"Order is delayed, please check AWB status",open
+T539,9982997376,2026-11-25T15:49:00,whatsapp,Courier marked attempted delivery without calling,closed
+T540,9105377351,2026-11-21T00:13:00,email,Tracking hasn't updated for 4 days,open

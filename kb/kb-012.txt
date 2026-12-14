@@ -1,0 +1,3 @@
+id: kb-012
+topic: brewing-beans
+text: For hot pour-over or drip coffee with Daily Brew Medium or Dark Roast beans, use a medium grind with a 1:15 coffee-to-water ratio (15 g coffee to 225 ml water at 92-96°C) and brew for 2.5-3 minutes.

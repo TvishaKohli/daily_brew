@@ -1,0 +1,3 @@
+id: kb-007
+topic: promotions
+text: Apply promo code BREW15 at checkout for 15% off on orders of ₹799 or more. BREW15 is valid once per customer and cannot be combined with other promo codes or bundle discounts.

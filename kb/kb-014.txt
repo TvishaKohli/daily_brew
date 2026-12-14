@@ -1,0 +1,3 @@
+id: kb-014
+topic: refunds-cancellations
+text: Orders can be cancelled before dispatch by contacting support with your order number. Approved refunds for cancelled orders or eligible damaged, leaking, or wrong items are credited to the original payment method within 5-7 business days.

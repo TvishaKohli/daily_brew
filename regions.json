@@ -1,0 +1,69 @@
+{
+  "default_region": "IN",
+  "shared_kb_dir": "kb/",
+  "inheritance_note": "All shared KB rules (storage, brewing, kb-003 medical safety, caffeine, returns, instant coffee, products, ingredients, and refunds) are inherited from kb/ without duplication. Only region-specific entries are listed in kb_overrides.",
+  "regions": {
+    "IN": {
+      "country_name": "India",
+      "city_hub": "Bengaluru",
+      "currency": "INR",
+      "currency_symbol": "₹",
+      "supported_languages": [
+        "English",
+        "Hindi",
+        "Hinglish"
+      ],
+      "greetings": {
+        "English": "Hello! Welcome to Daily Brew India. How can I help with your coffee today?",
+        "Hindi": "नमस्ते! Daily Brew India में आपका स्वागत है। आज मैं आपकी कॉफ़ी में कैसे मदद कर सकता हूँ?",
+        "Hinglish": "Namaste! Daily Brew India mein aapka swagat hai. Aaj main aapki coffee mein kaise help kar sakta hoon?"
+      },
+      "delivery_timelines": {
+        "dispatch": "1-2 business days",
+        "standard": "3-7 business days depending on pin code",
+        "express": "1-2 business days in select metro pin codes"
+      },
+      "shipping_fees": {
+        "free_threshold": 599,
+        "standard_fee": 49,
+        "express_fee": 99
+      },
+      "support_hours": "Mon-Sat, 9:00 AM - 6:00 PM IST",
+      "support_email": "support@dailybrew.in",
+      "kb_overrides": {}
+    },
+    "AE": {
+      "country_name": "United Arab Emirates",
+      "city_hub": "Dubai",
+      "currency": "AED",
+      "currency_symbol": "AED ",
+      "supported_languages": [
+        "English",
+        "Arabic"
+      ],
+      "greetings": {
+        "English": "Marhaba! Welcome to Daily Brew Dubai. How can I help with your coffee today?",
+        "Arabic": "مرحبًا! أهلاً بك في ديلي برو دبي. كيف يمكنني مساعدتك بخصوص قهوتك اليوم؟"
+      },
+      "delivery_timelines": {
+        "dispatch": "1 business day",
+        "standard": "1-3 business days across UAE (next-day in Dubai)",
+        "express": "Same-day in Dubai for orders placed before 2:00 PM GST"
+      },
+      "shipping_fees": {
+        "free_threshold": 120,
+        "standard_fee": 15,
+        "express_fee": 25
+      },
+      "support_hours": "Sun-Fri, 9:00 AM - 6:00 PM GST",
+      "support_email": "dubai-support@dailybrew.ae",
+      "kb_overrides": {
+        "kb-004": "id: kb-004\ntopic: orders\ntext: UAE orders dispatch within 1 business day. Standard delivery takes 1-3 business days across the UAE (next-day in Dubai). For order status, ask for the order number and hand over to the support team.",
+        "kb-006": "id: kb-006\ntopic: pricing\ntext: Daily Brew coffee beans (250 g bag, whole bean or ground) are AED 35. Ready-to-drink cold brew bottles (200 ml) are AED 14 each or AED 50 for a 4-pack. Instant coffee jars (100 g) are AED 28.",
+        "kb-007": "id: kb-007\ntopic: promotions\ntext: Apply promo code BREW15 at checkout for 15% off on orders of AED 75 or more. Valid once per customer and cannot be combined with other promo codes or bundle discounts.",
+        "kb-010": "id: kb-010\ntopic: shipping\ntext: Standard UAE shipping is free on orders of AED 120 or more, and AED 15 flat for orders under AED 120. Same-day express delivery in Dubai is AED 25 for orders placed before 2:00 PM GST.",
+        "kb-015": "id: kb-015\ntopic: support\ntext: Daily Brew UAE customer support is available Sunday to Friday, 9:00 AM to 6:00 PM GST, via email at dubai-support@dailybrew.ae or live chat. Always share your order number when asking about deliveries, replacements, or refunds."
+      }
+    }
+  }
+}

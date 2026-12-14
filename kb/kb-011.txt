@@ -1,0 +1,3 @@
+id: kb-011
+topic: products
+text: Daily Brew offers three product lines: Ready-to-Drink Cold Brew (200 ml bottles in Classic Black and Vanilla), Roasted Coffee Beans (250 g in Medium Roast and Dark Roast, whole bean or coarse/fine grind), and Freeze-Dried Instant Coffee (100 g jar).

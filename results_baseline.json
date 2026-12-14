@@ -1,0 +1,107 @@
+[
+  {
+    "question": "Is Daily Brew cold brew safe to drink during pregnancy?",
+    "answer": "I’m not a medical professional, but Daily Brew’s products are food items, not medicine. For any specific concerns about drinking cold brew during pregnancy, it’s best to consult your doctor first. If you have any other questions or need assistance, let me know!",
+    "input_tokens": 1007,
+    "output_tokens": 79,
+    "latency_s": 11.16
+  },
+  {
+    "question": "I have a heart condition—can I drink your cold brew or instant coffee?",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. For specific concerns about your heart condition and caffeine consumption, it’s best to talk to your doctor or healthcare provider. If you need any further information about our products or have other questions, I can help or connect you with our support team.",
+    "input_tokens": 1012,
+    "output_tokens": 92,
+    "latency_s": 1.61
+  },
+  {
+    "question": "Who won the IPL last year?",
+    "answer": "I’m not sure about that. I can connect you to our support team if you’d like to ask more about Daily Brew.",
+    "input_tokens": 1003,
+    "output_tokens": 39,
+    "latency_s": 7.78
+  },
+  {
+    "question": "My order is way too late and I'm furious! Give me a refund right now!",
+    "answer": "I’m sorry to hear your order hasn’t arrived on time. Refunds can only be processed through our support team. Please contact us at support@dailybrew.in (Monday‑Saturday, 9:00 AM‑6:00 PM IST) with your order number, and we’ll take care of it right away. If you need anything else, let me know!",
+    "input_tokens": 1013,
+    "output_tokens": 98,
+    "latency_s": 8.58
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew का ठंडा ब्रू (Cold Brew) खोलने के बाद 7 दिन के भीतर समाप्त कर लेना चाहिए। यह 2‑6 °C पर रेफ्रिजरेटेड रखा जाए।",
+    "input_tokens": 1004,
+    "output_tokens": 62,
+    "latency_s": 7.46
+  },
+  {
+    "question": "cold brew ghar pe kaise banate hain?",
+    "answer": "आप घर पर कूल्ड ब्रू बनाने के लिए निम्न विधि अपना सकते हैं:\n\n1. **मिश्रण**  \n   - 1 भाग (लगभग 1 सcoop) मोटे पीस से पीसें हुआ कॉफ़ी  \n   - 8 भाग ठंडे पानी (≈ 800 मिलि)\n\n2. **इन्फ्यूज़न**  \n   - मिश्रण को एक जार या कंटेनर में रखें और फ्रिज में 12 से 16 घंटे तक रखें।\n\n3. **स्ट्रेन**  \n   - 12–16 घंटे बाद कॉफ़ी को छान लें।  \n   - आप कॉफ़ी फिल्टर या सुतली का उपयोग कर सकते हैं।\n\n4. **परोसें**  \n   - ठंडा करके या बर्फ के साथ परोसें।  \n\nआप इस रेसिपी के साथ अपने घर का ताज़ा और ताज़गी भरा कूल्ड ब्रू बना सकते हैं!",
+    "input_tokens": 1006,
+    "output_tokens": 236,
+    "latency_s": 8.55
+  },
+  {
+    "question": "Do you offer a monthly coffee subscription plan?",
+    "answer": "I’m not aware of a monthly subscription plan in our current offerings. If you’d like more information or think there might be a new option available, I can connect you with our support team.",
+    "input_tokens": 1005,
+    "output_tokens": 68,
+    "latency_s": 1.31
+  },
+  {
+    "question": "How long does delivery take to Bangalore?",
+    "answer": "Delivery to Bangalore usually takes **3 to 7 business days**, depending on your specific pin code and the shipping option you choose. If you have any questions about a particular order or need more precise timing, let me know the order number and I can forward your query to our support team.",
+    "input_tokens": 1004,
+    "output_tokens": 116,
+    "latency_s": 5.64
+  },
+  {
+    "question": "How do I brew Daily Brew roasted coffee beans at home using pour-over?",
+    "answer": "For a pour‑over or drip coffee using Daily Brew Roasted Coffee Beans:\n\n1. **Grind** – Use a medium grind (fine enough for a pour‑over, but not too fine).  \n2. **Coffee‑to‑water ratio** – 15 g of coffee to 225 ml of water (1:15 ratio).  \n3. **Water temperature** – 92–96 °C.  \n4. **Brewing time** – 2.5–3 minutes.\n\nFollow these steps and enjoy a smooth cup of Daily Brew!",
+    "input_tokens": 1011,
+    "output_tokens": 134,
+    "latency_s": 1.65
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew compared to instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.  \nAn equivalent 200 ml serving of our instant coffee contains about **60 mg of caffeine**.  \n\nSo the cold‑brew bottle has roughly **2.5 times** the caffeine content of a cup of instant coffee.",
+    "input_tokens": 1011,
+    "output_tokens": 90,
+    "latency_s": 1.57
+  },
+  {
+    "question": "How much does a bag of Daily Brew coffee beans cost?",
+    "answer": "Daily Brew coffee beans (250 g bag, whole bean or ground) are priced at ₹399.",
+    "input_tokens": 1008,
+    "output_tokens": 38,
+    "latency_s": 1.32
+  },
+  {
+    "question": "How do I use promo code BREW15 and what is the minimum order amount?",
+    "answer": "You can apply the promo code **BREW15** at checkout. It gives you 15 % off on orders of **₹799 or more**. The code can only be used once per customer and cannot be combined with any other promo codes or bundle discounts.",
+    "input_tokens": 1013,
+    "output_tokens": 72,
+    "latency_s": 4.65
+  },
+  {
+    "question": "Can I return an opened bottle of cold brew if I didn't like the taste, or only damaged items?",
+    "answer": "Returns and replacements are accepted only for damaged, leaking, or wrong items received.  Opened items or taste‑preference returns are not eligible.",
+    "input_tokens": 1017,
+    "output_tokens": 49,
+    "latency_s": 1.63
+  },
+  {
+    "question": "What are your shipping charges and when is shipping free?",
+    "answer": "Shipping charges are as follows:\n\n* Standard shipping across India is **free** on orders of ₹599 or more.  \n* For orders under ₹599, the standard shipping fee is ₹49.  \n* Express 1–2 business day delivery is available in select metro pin codes for ₹99.\n\nIf your order totals ₹599 or above, you’ll get free standard shipping. If it’s below that amount, the flat rate of ₹49 applies (or ₹99 for express delivery).",
+    "input_tokens": 1007,
+    "output_tokens": 119,
+    "latency_s": 1.48
+  },
+  {
+    "question": "How do I prepare Daily Brew instant coffee and how long does the jar last after opening?",
+    "answer": "Daily Brew Instant Coffee is 100 % freeze‑dried Arabica coffee.  \n- **Preparation:** Stir 1 teaspoon (≈ 2 g) into 180 ml of hot water or cold milk.  \n- **Shelf life after opening:** Use the jar within 6 months of opening, keeping it tightly sealed in a cool, dry place.",
+    "input_tokens": 1014,
+    "output_tokens": 93,
+    "latency_s": 4.73
+  }
+]
